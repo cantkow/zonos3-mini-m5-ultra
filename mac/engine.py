@@ -16,7 +16,7 @@ TEXTNORM_COMMIT = "170c571e75034c9a9f3bece9885c36d8dae77df2"
 TEXTNORM_REPO = "https://github.com/Zyphra/zyphra-textnorm"
 
 # where tensorfold_sha lives until ashhart/TensorFold#3732 lands
-TENSORFOLD_REPO = "https://github.com/BobClawblaw/TensorFold"
+TENSORFOLD_REPO = "https://github.com/cantkow/TensorFold"
 TENSORFOLD_BRANCH = "zonos3-metal"
 
 

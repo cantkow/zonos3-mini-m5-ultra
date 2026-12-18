@@ -3,7 +3,7 @@
 model_dir = "~/models/ZONOS3-Mini"
 
 [engine]
-tensorfold_src = "~/github/TensorFold"   # a clone of TensorFold; the pinned commit is fetched from BobClawblaw/TensorFold
+tensorfold_src = "~/github/TensorFold"   # a clone of TensorFold; the pinned commit is fetched from cantkow/TensorFold
 zig = "~/tools/zig-0.17.0/zig"
 
 [local]

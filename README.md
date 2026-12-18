@@ -16,7 +16,7 @@ follow-ups up to #3885); it is not merged yet.
 | --- | --- |
 | Checkpoint | `Zyphra/ZONOS3-Mini` at `2921b8821772b0bd10a04456863d21abf9d2f283` (Apache-2.0) |
 | Steering bundle, LACI heads, short-text registry | `github.com/Zyphra/ZONOS3-Mini` at `96d9e0ec1e39083ed336ac78f24e3dbc93721c0f` (MIT), fetched by `mac build` |
-| Engine | BobClawblaw/TensorFold `zonos3-metal` at `ef38d3707` (tag `zonos3-metal-ef38d3707`, draft ashhart/TensorFold#3732), Zig 0.17.0 |
+| Engine | cantkow/TensorFold `zonos3-metal` at `ef38d3707` (tag `zonos3-metal-ef38d3707`, draft ashhart/TensorFold#3732), Zig 0.17.0 |
 
 ## Quick start
 
@@ -135,7 +135,7 @@ streamed, and every reply repeats byte for byte and streams the same bytes.
 - **The same audio as before:** the `speech` plan's four replies are byte-identical to those of the previous pin
   (`52228c3dd`, one request at a time).
 - **The same requests on the RTX 5090:** 31 of the 32 replies both machines' evidence holds have the same length as
-  the [5090 recipe](https://github.com/BobClawblaw/zonos3-mini-rtx-5090)'s and 16-bit samples within 3 of it (SNR
+  the [5090 recipe](https://github.com/cantkow/zonos3-mini-rtx-5090)'s and 16-bit samples within 3 of it (SNR
   91.1 to 100.1 dB). The other, the `by-span` edit, has the same length and the same plan but differs from 1.5 s
   on, inside the edited span (36.6 dB). The cause is its input: it edits a clip each server spoke itself, and the two
   clips differ by at most one sample level, which is enough to change the clip's codes and so the seeded draw. Sent the
